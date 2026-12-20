@@ -18,7 +18,7 @@ describe('audio license', () => {
 
   it('keeps the audio notice and license texts in public', () => {
     expect(existsSync(new URL('../public/audio/LICENSE.txt', import.meta.url))).toBe(true);
-    expect(existsSync(new URL('../public/licenses/AGPLNC-1.0.txt', import.meta.url))).toBe(true);
+    expect(existsSync(new URL('../public/licenses/AGPL-3.0-NC.txt', import.meta.url))).toBe(true);
   });
 });
 

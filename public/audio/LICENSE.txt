@@ -27,5 +27,5 @@ jurisdiction license with the same elements, or a Creative Commons Compatible
 License, as section 4(b) of the license provides.
 
 This license applies only to the audio files. The CASSIE PLUS program code is
-licensed separately under AGPLNC-1.0 and does not relicense this audio.
+licensed separately under AGPL-3.0 NC and does not relicense this audio.
 This is an independent fan project and is not endorsed by Northwood Studios.

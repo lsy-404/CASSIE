@@ -115,7 +115,7 @@ Underlines distinguish recognized commands and tags (blue), original recordings 
 
 Echogarden's synthesis-reference MFCC/DTW alignment estimates phoneme boundaries from the actual audio, including the beginnings and endings of source words. Selection first favors the target word position, then neighboring phones and continuous source windows, with duration used to break ties. The renderer joins measured windows with short crossfades. These automatically aligned fragments can sound rough; pronunciation and transitions remain experimental.
 
-Generation code, timestamp selection and composition code are AGPLNC-1.0. The original and excerpted game audio retain CC BY-SA 3.0. Reproduce the timestamp index using `scripts/build-phonemes.mjs`; the source and output hashes are in `data/phonemes-manifest.json`.
+Generation code, timestamp selection and composition code are AGPL-3.0 NC. The original and excerpted game audio retain CC BY-SA 3.0. Reproduce the timestamp index using `scripts/build-phonemes.mjs`; the source and output hashes are in `data/phonemes-manifest.json`.
 
 ## URL loading and direct export
 
@@ -142,12 +142,12 @@ Supported option keys are `pitch` (0.65–1.35), `volume` (0–1), `gap` (0–0.
 
 | Material | License |
 | --- | --- |
-| Program code | AGPLNC-1.0, see [LICENSE](LICENSE) |
+| Program code | AGPL-3.0 NC, see [LICENSE](LICENSE) |
 | SCP: Secret Laboratory CASSIE audio and the bundled Opus adaptations (`public/audio`) | CC BY-SA 3.0, credit Northwood Studios and contributors; the files were re-encoded and some cut to excerpts, see [LICENSE-AUDIO.md](LICENSE-AUDIO.md) and `public/audio/LICENSE.txt` |
 | Tab icon (SCP Foundation emblem, modified) | CC BY-SA 3.0, from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SCP_Foundation_(emblem).svg) |
 | Third-party packages | Their own licenses, see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) |
 
-The licenses are also served on the site at `licenses.html`; the icon is regenerated with `node scripts/build-icons.mjs`; decoder and FFmpeg source locations are listed in THIRD_PARTY_NOTICES.md. The AGPLNC-1.0 does not relicense the audio or the icon. No game executable or proprietary game source is included. Source and build instructions are in this repository; extraction provenance is in `data/`.
+The licenses are also served on the site at `licenses.html`; the icon is regenerated with `node scripts/build-icons.mjs`; decoder and FFmpeg source locations are listed in THIRD_PARTY_NOTICES.md. The AGPL-3.0 NC does not relicense the audio or the icon. No game executable or proprietary game source is included. Source and build instructions are in this repository; extraction provenance is in `data/`.
 
 ## Acknowledgements
 

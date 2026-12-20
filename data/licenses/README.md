@@ -19,4 +19,4 @@ The tab icon (`public/favicon.svg`, `public/favicon.ico`, `public/apple-touch-ic
 - Author: the original SCP logo was designed by far2; the first high-resolution PNG version was made by Aelanna. The Commons file page credits the SCP Wiki as source.
 - License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), as stated on the Commons file page, which also carries a simple-shape public-domain tag. CC BY-SA 3.0 is applied here as the more restrictive of the two.
 - Changes: recoloured white on a dark rounded square, ring, outline and arrow strokes thickened, rasterized to ICO and PNG with `node scripts/build-icons.mjs`.
-- The icon is under its own license, separate from the project's AGPLNC-1.0 program code.
+- The icon is under its own license, separate from the project's AGPL-3.0 NC program code.
