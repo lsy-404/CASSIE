@@ -25,5 +25,5 @@
     "failureCount": 0,
     "failures": []
   },
-  "licenseNote": "The source speech files remain SCP: Secret Laboratory assets under the included CC BY-SA 3.0 evidence. The phoneme-window generation code is part of this AGPL-3.0 NC project; Echogarden alignment used eSpeak-NG reference synthesis."
+  "licenseNote": "The source speech files remain SCP: Secret Laboratory assets under the included CC BY-SA 3.0 evidence. The phoneme-window generation code is part of this AGPL-3.0 under Responsible Source project; Echogarden alignment used eSpeak-NG reference synthesis."
 }

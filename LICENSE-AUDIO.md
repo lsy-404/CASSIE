@@ -7,4 +7,4 @@ The CASSIE speech and background audio shipped in `public/audio/*.opus` is adapt
 - The game's own license file: [data/licenses/scpsl-license.txt](data/licenses/scpsl-license.txt)
 - Provenance and source details: [data/licenses/README.md](data/licenses/README.md)
 
-The program code is licensed separately under AGPL-3.0 NC ([LICENSE](LICENSE)). That license covers only the code and does not relicense the audio.
+The program code is licensed separately under AGPL-3.0 under Responsible Source ([LICENSE](LICENSE)). That license covers only the code and does not relicense the audio.
