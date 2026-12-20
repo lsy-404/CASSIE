@@ -55,12 +55,12 @@ const recipe = {
   homepage: 'https://github.com/lsy-404/CASSIE',
   version: pkg.version, tag, buildTime: new Date().toISOString(),
   package: { artifact: 'overture.tar.gz', sha256, bytes: archive.length },
-  license: { id: 'AGPL-3.0-only', text: license },
+  license: { id: 'AGPLNC-1.0', text: license },
   terms: {
     required: true,
     texts: {
-      '*': 'Program code is AGPL-3.0-only. SCP: Secret Laboratory voice recordings and Opus adaptations are CC BY-SA 3.0, credited to Northwood Studios and contributors. Third-party software retains its licenses. This package serves static assets only and stores no account credential in the deployed app.',
-      'zh-CN': '程序代码采用 AGPL-3.0-only。SCP: Secret Laboratory 的录音及 Opus 改编采用 CC BY-SA 3.0，并保留 Northwood Studios 与贡献者署名。第三方软件保留原许可。本包仅提供静态资源，部署后的应用不保存账户凭证。',
+      '*': 'Program code is AGPLNC-1.0. SCP: Secret Laboratory voice recordings and Opus adaptations are CC BY-SA 3.0, credited to Northwood Studios and contributors. Third-party software retains its licenses. This package serves static assets only and stores no account credential in the deployed app.',
+      'zh-CN': '程序代码采用 AGPLNC-1.0。SCP: Secret Laboratory 的录音及 Opus 改编采用 CC BY-SA 3.0，并保留 Northwood Studios 与贡献者署名。第三方软件保留原许可。本包仅提供静态资源，部署后的应用不保存账户凭证。',
     },
   },
   authModes: ['oauth', 'auto'],

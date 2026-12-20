@@ -4,7 +4,7 @@
   "packageManager": "pnpm@10.32.1",
   "private": true,
   "type": "module",
-  "license": "AGPL-3.0-only",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "postinstall": "node scripts/prepare-ffmpeg.mjs && node scripts/prepare-spelling.mjs",
     "dev": "vite --host 127.0.0.1",

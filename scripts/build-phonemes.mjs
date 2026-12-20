@@ -211,7 +211,7 @@ if (limit === undefined) {
     outputSha256: hash(Buffer.from(json)),
     aligner: output.aligner,
     selection: output.selection,
-    licenseNote: "The source speech files remain SCP: Secret Laboratory assets under the included CC BY-SA 3.0 evidence. The phoneme-window generation code is part of this AGPL-3.0-only project; Echogarden alignment used eSpeak-NG reference synthesis.",
+    licenseNote: "The source speech files remain SCP: Secret Laboratory assets under the included CC BY-SA 3.0 evidence. The phoneme-window generation code is part of this AGPLNC-1.0 project; Echogarden alignment used eSpeak-NG reference synthesis.",
   }, null, 2)}\n`, "utf8");
 } else {
   const previewOutput = join(root, "work", "phonemes-preview.json");
